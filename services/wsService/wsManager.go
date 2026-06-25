@@ -15,7 +15,7 @@ type Client struct {
 	//Connected socket
 	Socket *websocket.Conn
 	//Message
-	Send chan []byte // keep type
+	Send chan []byte
 }
 
 type ClientManager struct {
